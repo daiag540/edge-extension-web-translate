@@ -1,0 +1,54 @@
+{
+  "name": "web-translator",
+  "version": "1.0.0",
+  "description": "A web translation extension supporting traditional APIs and LLM-based translation with domain-specific glossary optimization.",
+  "type": "module",
+  "license": "MIT",
+  "author": "andydai <2024122379@stu.cqmu.edu.cn> (daiag540-git)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daiag540/edge-extension-web-translate"
+  },
+  "keywords": [
+    "chrome-extension",
+    "translation",
+    "llm",
+    "glossary",
+    "i18n",
+    "openai",
+    "deepl"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "build:firefox": "cross-env TARGET=firefox vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src --ext .ts,.vue",
+    "lint:fix": "eslint src --ext .ts,.vue --fix",
+    "format": "prettier --write \"src/**/*.{ts,vue,css,html,json}\"",
+    "zip": "node scripts/zip.mjs",
+    "release": "npm run build && npm run zip"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.25",
+    "@types/chrome": "^0.0.260",
+    "@types/node": "^20.11.30",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "@vue/tsconfig": "^0.5.1",
+    "archiver": "^7.0.1",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^9.23.0",
+    "prettier": "^3.2.5",
+    "sass": "^1.72.0",
+    "typescript": "^5.4.3",
+    "vite": "^5.2.6",
+    "vue-tsc": "^2.0.7"
+  },
+  "dependencies": {
+    "vue": "^3.4.21"
+  }
+}

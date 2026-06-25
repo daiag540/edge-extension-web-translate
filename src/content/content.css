@@ -1,0 +1,12 @@
+/* Content script styles — minimal, as the panel uses Shadow DOM */
+
+/* Ensure our panel container doesn't interfere with page layout */
+#wt-translator-panel {
+  pointer-events: auto;
+}
+
+/* Highlight for translated text nodes (optional, subtle) */
+.wt-translated-text {
+  background-color: rgba(59, 130, 246, 0.05);
+  transition: background-color 0.3s ease;
+}

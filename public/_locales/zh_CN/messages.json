@@ -1,0 +1,143 @@
+{
+  "extDescription": {
+    "message": "支持传统API和大模型翻译的网页翻译扩展，具备垂直领域术语优化功能。"
+  },
+  "appName": {
+    "message": "网页翻译助手"
+  },
+  "translate": {
+    "message": "翻译"
+  },
+  "translateSelection": {
+    "message": "翻译选中内容"
+  },
+  "translatePage": {
+    "message": "翻译整个页面"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "provider": {
+    "message": "翻译提供商"
+  },
+  "apiKey": {
+    "message": "API 密钥"
+  },
+  "targetLang": {
+    "message": "目标语言"
+  },
+  "sourceLang": {
+    "message": "源语言"
+  },
+  "autoDetect": {
+    "message": "自动检测"
+  },
+  "glossary": {
+    "message": "术语表"
+  },
+  "glossaryDesc": {
+    "message": "自定义垂直领域术语映射，优化翻译质量"
+  },
+  "addTerm": {
+    "message": "添加术语"
+  },
+  "source": {
+    "message": "源文本"
+  },
+  "target": {
+    "message": "目标文本"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "import": {
+    "message": "导入"
+  },
+  "export": {
+    "message": "导出"
+  },
+  "domain": {
+    "message": "领域"
+  },
+  "allDomains": {
+    "message": "全部领域"
+  },
+  "enabled": {
+    "message": "已启用"
+  },
+  "disabled": {
+    "message": "已禁用"
+  },
+  "apiEndpoint": {
+    "message": "API 地址"
+  },
+  "model": {
+    "message": "模型"
+  },
+  "promptTemplate": {
+    "message": "提示词模板"
+  },
+  "cacheEnabled": {
+    "message": "启用翻译缓存"
+  },
+  "testTranslation": {
+    "message": "测试翻译"
+  },
+  "testing": {
+    "message": "测试中..."
+  },
+  "testSuccess": {
+    "message": "翻译成功！"
+  },
+  "testFailed": {
+    "message": "翻译失败"
+  },
+  "noApiKey": {
+    "message": "请先输入 API 密钥"
+  },
+  "copied": {
+    "message": "已复制到剪贴板"
+  },
+  "clearCache": {
+    "message": "清除缓存"
+  },
+  "cacheCleared": {
+    "message": "缓存已清除"
+  },
+  "restoreOriginal": {
+    "message": "恢复原文"
+  },
+  "translationMode": {
+    "message": "翻译模式"
+  },
+  "modeSelection": {
+    "message": "仅选中翻译"
+  },
+  "modeHover": {
+    "message": "悬停翻译"
+  },
+  "modePage": {
+    "message": "整页翻译"
+  },
+  "glossaryOptimization": {
+    "message": "术语优化"
+  },
+  "glossaryModeOff": {
+    "message": "禁用"
+  },
+  "glossaryModeReplace": {
+    "message": "预替换"
+  },
+  "glossaryModePrompt": {
+    "message": "LLM提示词注入"
+  },
+  "glossaryModePost": {
+    "message": "后处理"
+  }
+}

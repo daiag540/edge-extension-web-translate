@@ -1,0 +1,143 @@
+{
+  "extDescription": {
+    "message": "A web translation extension supporting traditional APIs and LLM-based translation with domain-specific glossary optimization."
+  },
+  "appName": {
+    "message": "Web Translator"
+  },
+  "translate": {
+    "message": "Translate"
+  },
+  "translateSelection": {
+    "message": "Translate Selection"
+  },
+  "translatePage": {
+    "message": "Translate Page"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "provider": {
+    "message": "Translation Provider"
+  },
+  "apiKey": {
+    "message": "API Key"
+  },
+  "targetLang": {
+    "message": "Target Language"
+  },
+  "sourceLang": {
+    "message": "Source Language"
+  },
+  "autoDetect": {
+    "message": "Auto Detect"
+  },
+  "glossary": {
+    "message": "Glossary"
+  },
+  "glossaryDesc": {
+    "message": "Custom domain-specific term mappings for translation optimization"
+  },
+  "addTerm": {
+    "message": "Add Term"
+  },
+  "source": {
+    "message": "Source"
+  },
+  "target": {
+    "message": "Target"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "import": {
+    "message": "Import"
+  },
+  "export": {
+    "message": "Export"
+  },
+  "domain": {
+    "message": "Domain"
+  },
+  "allDomains": {
+    "message": "All Domains"
+  },
+  "enabled": {
+    "message": "Enabled"
+  },
+  "disabled": {
+    "message": "Disabled"
+  },
+  "apiEndpoint": {
+    "message": "API Endpoint"
+  },
+  "model": {
+    "message": "Model"
+  },
+  "promptTemplate": {
+    "message": "Prompt Template"
+  },
+  "cacheEnabled": {
+    "message": "Enable Translation Cache"
+  },
+  "testTranslation": {
+    "message": "Test Translation"
+  },
+  "testing": {
+    "message": "Testing..."
+  },
+  "testSuccess": {
+    "message": "Translation successful!"
+  },
+  "testFailed": {
+    "message": "Translation failed"
+  },
+  "noApiKey": {
+    "message": "Please enter API key first"
+  },
+  "copied": {
+    "message": "Copied to clipboard"
+  },
+  "clearCache": {
+    "message": "Clear Cache"
+  },
+  "cacheCleared": {
+    "message": "Cache cleared"
+  },
+  "restoreOriginal": {
+    "message": "Restore Original"
+  },
+  "translationMode": {
+    "message": "Translation Mode"
+  },
+  "modeSelection": {
+    "message": "Selection Only"
+  },
+  "modeHover": {
+    "message": "Hover to Translate"
+  },
+  "modePage": {
+    "message": "Full Page"
+  },
+  "glossaryOptimization": {
+    "message": "Glossary Optimization"
+  },
+  "glossaryModeOff": {
+    "message": "Disabled"
+  },
+  "glossaryModeReplace": {
+    "message": "Pre-replace"
+  },
+  "glossaryModePrompt": {
+    "message": "LLM Prompt Injection"
+  },
+  "glossaryModePost": {
+    "message": "Post-process"
+  }
+}
